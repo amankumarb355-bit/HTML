@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login Here</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f2f2f2;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+    .login-box {
+        border: 2px solid black;
+        width: 400px;
+        background: white;
+        padding: 0;
+    }
+    .login-header {
+        text-align: center;
+        border-bottom: 2px solid black;
+        padding: 12px;
+        font-weight: bold;
+        font-size: 18px;
+    }
+    .login-body {
+        padding: 25px 20px;
+    }
+    .form-group {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+        justify-content: space-between;
+    }
+    .form-group label {
+        font-weight: bold;
+        width: 100px;
+    }
+    .form-group input {
+        flex: 1;
+        padding: 8px;
+        border: 2px solid black;
+        border-radius: 20px;
+        outline: none;
+    }
+    .btn-login {
+        padding: 8px 25px;
+        border: 2px solid black;
+        border-radius: 10px;
+        background: white;
+        font-weight: bold;
+        cursor: pointer;
+        margin-left: 100px;
+    }
+    .forgot {
+        float: right;
+        font-size: 14px;
+        margin-top: 10px;
+        cursor: pointer;
+        text-decoration: underline;
+    }
+    .btn-newuser {
+        padding: 8px 20px;
+        border: 2px solid black;
+        border-radius: 15px;
+        background: white;
+        font-weight: bold;
+        cursor: pointer;
+        margin-top: 30px;
+    }
+</style>
+</head>
+<body>
+
+<div class="login-box">
+    <div class="login-header">
+        LOGIN HERE
+    </div>
+    <div class="login-body">
+        <form>
+            <div class="form-group">
+                <label>User Name</label>
+                <input type="text" name="username">
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" name="password">
+            </div>
+            
+            <button type="submit" class="btn-login">LOGIN</button>
+            <span class="forgot">Forgot Password</span>
+            
+            <br>
+            <button type="button" class="btn-newuser">New User</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
